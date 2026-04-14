@@ -1,0 +1,43 @@
+server:
+  port: ${SERVER_PORT:8080}
+spring:
+  cloud:
+    gateway:
+      globalcors:
+        add-to-simple-url-handler-mapping: true
+        corsConfigurations:
+          '[/**]':
+            allowedOrigins:
+              - "http://localhost:3000"
+              - "http://localhost:5173"
+              - "http://127.0.0.1:5173"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - OPTIONS
+            allowedHeaders:
+              - "*"
+            allowCredentials: true
+      routes:
+        - id: auth
+          uri: ${AUTH_SERVICE_URI:http://auth-service:8081}
+          predicates:
+            - Path=/auth/**
+        - id: intake
+          uri: ${INTAKE_SERVICE_URI:http://intake-service:8082}
+          predicates:
+            - Path=/api/files,/api/files/**,/api/upload,/api/upload/**
+        - id: parser
+          uri: ${PARSER_SERVICE_URI:http://parser-service:8083}
+          predicates:
+            - Path=/api/transactions,/api/transactions/**,/api/source-file-errors,/api/source-file-errors/**,/api/dlq/**,/api/parser-admin/**,/api/parser-replay/**,/api/parser/files/**
+        - id: reports
+          uri: ${REPORT_SERVICE_URI:http://report-service:8084}
+          predicates:
+            - Path=/api/reports,/api/reports/**,/api/audit,/api/audit/**,/api/report-templates,/api/report-templates/**,/api/report-schedules,/api/report-schedules/**
+        - id: replay
+          uri: ${REPLAY_SERVICE_URI:http://replay-service:8086}
+          predicates:
+            - Path=/api/replay-approvals,/api/replay-approvals/**

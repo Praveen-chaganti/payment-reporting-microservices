@@ -1,0 +1,7 @@
+CREATE TABLE tenant_bank (
+  id BIGSERIAL PRIMARY KEY,
+  tenant_id VARCHAR(100) UNIQUE NOT NULL,
+  bank_name VARCHAR(255),
+  client_name VARCHAR(255),
+  active BOOLEAN NOT NULL DEFAULT TRUE
+);

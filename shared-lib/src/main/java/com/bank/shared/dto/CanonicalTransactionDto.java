@@ -1,0 +1,31 @@
+package com.bank.shared.dto;
+import com.bank.shared.model.PaymentRail;
+import java.math.BigDecimal;
+import java.time.LocalDate;
+public record CanonicalTransactionDto(
+    Long sourceFileId,
+    String transactionId,
+    PaymentRail railType,
+    String sourceFormat,
+    String accountNumber,
+    String accountName,
+    String routingNumber,
+    String customerId,
+    BigDecimal amount,
+    String currency,
+    String debitCreditFlag,
+    String transactionCode,
+    String transactionDescription,
+    LocalDate effectiveDate,
+    LocalDate postingDate,
+    LocalDate valueDate,
+    String referenceNumber,
+    String traceNumber,
+    String senderName,
+    String receiverName,
+    String status,
+    String returnReason,
+    boolean freshData,
+    boolean exceptionFlag,
+    String rawPayloadJson
+) {}

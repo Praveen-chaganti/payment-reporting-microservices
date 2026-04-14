@@ -1,0 +1,38 @@
+[
+  {
+    "messageId": "RTP-20260319-1001",
+    "reference": "E2E-RTP-1001",
+    "endToEndId": "E2E-RTP-1001",
+    "requestForPaymentId": "RFP-77881",
+    "amount": 125.25,
+    "currency": "USD",
+    "senderName": "Retail Customer A",
+    "receiverName": "Merchant One",
+    "debtorName": "Retail Customer A",
+    "debtorAccount": "455566667777",
+    "creditorName": "Merchant One",
+    "creditorAccount": "111122223333",
+    "settlementMethod": "CLRG",
+    "clearingSystemReference": "RTPCLR0001",
+    "status": "SETTLED",
+    "remittanceInformation": "Invoice 1001"
+  },
+  {
+    "messageId": "RTP-20260319-1002",
+    "reference": "E2E-RTP-1002",
+    "endToEndId": "E2E-RTP-1002",
+    "requestForPaymentId": "RFP-77882",
+    "amount": 89.99,
+    "currency": "USD",
+    "senderName": "Retail Customer B",
+    "receiverName": "Merchant Two",
+    "debtorName": "Retail Customer B",
+    "debtorAccount": "499900001111",
+    "creditorName": "Merchant Two",
+    "creditorAccount": "222233334444",
+    "settlementMethod": "CLRG",
+    "clearingSystemReference": "RTPCLR0002",
+    "status": "SETTLED",
+    "remittanceInformation": "Invoice 1002"
+  }
+]

@@ -1,0 +1,12 @@
+com/bank/intake/service/ChecksumService.class
+com/bank/intake/service/IntakeService.class
+com/bank/intake/repository/SourceFileRepository.class
+com/bank/intake/model/SourceFile.class
+com/bank/intake/IntakeServiceApplication.class
+com/bank/intake/config/S3Config.class
+com/bank/intake/config/KafkaConfig.class
+com/bank/intake/model/TenantBank.class
+com/bank/intake/config/SecurityConfig.class
+com/bank/intake/config/CorsConfig.class
+com/bank/intake/service/ObjectStorageService.class
+com/bank/intake/controller/FileController.class

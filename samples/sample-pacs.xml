@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document>
+  <FIToFICstmrCdtTrf>
+    <CdtTrfTxInf>
+      <InstrId>REF-88211</InstrId>
+      <InstdAmt>745.10</InstdAmt>
+      <Nm>Bank Sender</Nm>
+      <Nm>Bank Receiver</Nm>
+      <IBAN>US445566778899</IBAN>
+    </CdtTrfTxInf>
+  </FIToFICstmrCdtTrf>
+</Document>

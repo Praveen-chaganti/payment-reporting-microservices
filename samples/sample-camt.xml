@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document>
+  <BkToCstmrStmt>
+    <Stmt>
+      <Ntry>
+        <Amt>1200.50</Amt>
+        <AcctSvcrRef>REF-77102</AcctSvcrRef>
+        <Nm>Client Sender</Nm>
+        <Nm>Client Receiver</Nm>
+        <IBAN>US1234567890123</IBAN>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>

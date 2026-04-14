@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document>
+  <CstmrCdtTrfInitn>
+    <CdtTrfTxInf>
+      <EndToEndId>REF-91003</EndToEndId>
+      <InstdAmt>300.00</InstdAmt>
+      <Nm>Corporate Sender</Nm>
+      <Nm>Vendor Receiver</Nm>
+      <IBAN>US998877665544</IBAN>
+    </CdtTrfTxInf>
+  </CstmrCdtTrfInitn>
+</Document>

@@ -1,0 +1,41 @@
+server:
+  port: ${SERVER_PORT:8083}
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://postgres:5432/parserdb}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD:postgres}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+  kafka:
+    bootstrap-servers: ${SPRING_KAFKA_BOOTSTRAP_SERVERS:kafka:29092}
+    consumer:
+      group-id: parser-service
+      auto-offset-reset: earliest
+    properties:
+      session.timeout.ms: 30000
+      heartbeat.interval.ms: 10000
+      max.poll.interval.ms: 300000
+      spring.json.trusted.packages: com.bank.shared.dto
+
+app:
+  storage:
+    endpoint: ${APP_STORAGE_ENDPOINT:http://minio:9000}
+    region: ${APP_STORAGE_REGION:us-east-1}
+    access-key: ${APP_STORAGE_ACCESS_KEY:minio}
+    secret-key: ${APP_STORAGE_SECRET_KEY:minio123}
+    bucket: ${APP_STORAGE_BUCKET:payments-raw}
+  kafka:
+    topics:
+      received: ${APP_KAFKA_TOPIC_RECEIVED:files.received}
+      parsed: ${APP_KAFKA_TOPIC_PARSED:payments.parsed}
+      dlq: ${APP_KAFKA_TOPIC_DLQ:payments.parser.dlq}
+      replay: ${APP_KAFKA_TOPIC_REPLAY:payments.replay}
+    listener-startup:
+      initial-delay-ms: ${APP_KAFKA_LISTENER_STARTUP_INITIAL_DELAY_MS:5000}
+      retry-delay-ms: ${APP_KAFKA_LISTENER_STARTUP_RETRY_DELAY_MS:5000}
+  security:
+    jwt-secret: ${JWT_SECRET:change-me-change-me-change-me-123456}

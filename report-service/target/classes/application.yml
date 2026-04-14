@@ -1,0 +1,32 @@
+server:
+  port: ${SERVER_PORT:8084}
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://postgres:5432/reportdb}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD:postgres}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+  quartz:
+    job-store-type: memory
+app:
+  minio:
+    endpoint: ${APP_MINIO_ENDPOINT:http://minio:9000}
+    access-key: ${MINIO_ROOT_USER:minio}
+    secret-key: ${MINIO_ROOT_PASSWORD:minio123}
+    reports-bucket: ${MINIO_BUCKET_REPORTS:payments-reports}
+  parser-service:
+    base-url: ${APP_PARSER_SERVICE_BASE_URL:http://parser-service:8083}
+    retry-attempts: ${APP_PARSER_SERVICE_RETRY_ATTEMPTS:12}
+    retry-delay-ms: ${APP_PARSER_SERVICE_RETRY_DELAY_MS:2000}
+  intake-service:
+    base-url: ${APP_INTAKE_SERVICE_BASE_URL:http://intake-service:8082}
+  auth:
+    jwt-secret: ${JWT_SECRET:replace-with-long-secret-replace-with-long-secret}
+
+report:
+  multi-tenant: true
+  account-masking: standard

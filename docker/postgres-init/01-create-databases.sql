@@ -1,0 +1,5 @@
+CREATE DATABASE authdb;
+CREATE DATABASE intakedb;
+CREATE DATABASE parserdb;
+CREATE DATABASE reportdb;
+CREATE DATABASE replaydb;

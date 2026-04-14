@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.bank.parser.parser.ach.NachaParserTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.193 s -- in com.bank.parser.parser.ach.NachaParserTest

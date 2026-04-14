@@ -1,0 +1,20 @@
+{
+  "wireType": "FEDWIRE",
+  "messageId": "WIRE-20260319-0001",
+  "reference": "WIRE-REF-0001",
+  "amount": 24500.75,
+  "currency": "USD",
+  "senderName": "Acme Treasury",
+  "receiverName": "Global Supplier LLC",
+  "accountNumber": "210000998877",
+  "originatorName": "Acme Treasury",
+  "originatorAccount": "210000998877",
+  "beneficiaryName": "Global Supplier LLC",
+  "beneficiaryAccount": "998800112233",
+  "senderBankId": "021000021",
+  "receiverBankId": "026009593",
+  "businessFunctionCode": "CTR",
+  "status": "PARSED",
+  "imad": "20260319BANKUS33AXXX00010001",
+  "omad": "20260319BANKUS33AXXX00010002"
+}

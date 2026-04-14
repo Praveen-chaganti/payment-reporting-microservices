@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/api-gateway/api-gateway.iml" filepath="$PROJECT_DIR$/api-gateway/api-gateway.iml" />
+      <module fileurl="file://$PROJECT_DIR$/auth-service/auth-service.iml" filepath="$PROJECT_DIR$/auth-service/auth-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/intake-service/intake-service.iml" filepath="$PROJECT_DIR$/intake-service/intake-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/parser-service/parser-service.iml" filepath="$PROJECT_DIR$/parser-service/parser-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/payments-reporting-platform.iml" filepath="$PROJECT_DIR$/payments-reporting-platform.iml" />
+      <module fileurl="file://$PROJECT_DIR$/replay-service/replay-service.iml" filepath="$PROJECT_DIR$/replay-service/replay-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/report-service/report-service.iml" filepath="$PROJECT_DIR$/report-service/report-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/shared-lib/shared-lib.iml" filepath="$PROJECT_DIR$/shared-lib/shared-lib.iml" />
+    </modules>
+  </component>
+</project>
